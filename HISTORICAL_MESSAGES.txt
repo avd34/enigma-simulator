@@ -1,0 +1,295 @@
+HISTORICAL ENIGMA MESSAGES
+==========================
+
+These six entries are the complete preset reference catalog. The H
+(Historical Keys) menu in modular.ino shows only entries for models enabled in
+src/BuildConfig.h. Select a listed preset, then type only the letters under
+CIPHERTEXT BODY.
+Ignore spaces and line breaks. The shown ring and window settings are left to
+right. Plug pairs are written as letters; on this simulator A=01 through Z=26.
+
+The raw deciphered text is Enigma output, regrouped for readability. It keeps
+the period's spelling and telegraph conventions (for example, X often marks
+punctuation). The formatted German expands common abbreviations and restores
+word boundaries and punctuation. The English sections translate the messages.
+Indicators and identifying groups are documented but excluded from the body
+to be typed at the preset's message starting position.
+
+
+1. 1930 ENIGMA MANUAL TEST
+--------------------------
+Context: This is a worked example from a German Enigma I key instruction
+manual dated 1930, rather than an intercepted wartime transmission. The
+manuals reached French intelligence in 1931. Its use of reflector A helped
+later researchers check the reconstructed wiring of that reflector.
+
+Machine:       Enigma I (A)
+Reflector:     UKW A
+Rotors:        II - I - III
+Ring settings: X - M - V  (24 - 13 - 22)
+Windows:       A - B - L
+Plug pairs:    AM FI NV PS TU WZ
+
+The transmitted six-letter indicator PKPJXI is omitted below. It was decoded
+at the separate ground setting FOL to obtain the ABL message start already
+loaded by this preset.
+
+CIPHERTEXT BODY (90 letters):
+GCDSE AHUGW TQGRK VLFGX UCALX VYMIG MMNMF DXTGN
+VHVRM MEVOU YFZSL RHDRR XFJWC FHUHM UNZEF RDISI
+KBGPM YVXUZ
+
+DECIPHERED MESSAGE (raw German):
+FEIND LIQEI NFANT ERIEK OLONN EBEOB AQTET XANFA
+NGSUE DAUSG ANGBA ERWAL DEXEN DEDRE IKMOS TWAER
+TSNEU STADT
+
+FORMATTED GERMAN PLAINTEXT:
+Feindliche Infanteriekolonne beobachtet.
+Anfang: Südausgang Bärwalde.
+Ende: drei Kilometer ostwärts Neustadt.
+
+ENGLISH TRANSLATION:
+Enemy infantry column observed.
+Beginning: southern exit of Bärwalde.
+End: three kilometres east of Neustadt.
+
+Source: https://cryptocellar.org/enigma/e-message-1930.html
+
+
+2. 07 JUL 1941 BARBAROSSA 20/1
+-------------------------------
+Context: The first part of a two-part radio message sent by the commander
+of the SS-Totenkopf Division to the LVI Army Corps during the German invasion
+of the Soviet Union. Part 2 follows as the next preset and uses a different
+message start. Select it separately after finishing this ciphertext.
+
+Machine:       Enigma I (B/C)
+Reflector:     UKW B
+Rotors:        II - IV - V
+Ring settings: B - U - L  (02 - 21 - 12)
+Windows:       B - L - A
+Plug pairs:    AV BS CG DL FU HZ IN KM OW RX
+
+The source header gives the indicator WXC KCH and identifying group RFUGZ.
+Neither belongs to the ciphertext body below. The recovered message start
+for this part is BLA.
+
+CIPHERTEXT BODY (174 letters):
+EDPUD NRGYS ZRCXN UYTPO MRMBO FKTBZ REZKM LXLVE
+FGUEY SIOZV EQMIK UBPMM YLKLT TDEIS MDICA GYKUA
+CTCDO MOHWX MUUIA UBSTS LRNBZ SZWNR FXWFY SSXJZ
+VIJHI DISHP RKLKA YUPAD TXQSP INQMA TLPIF SVKDA
+SCTAC DPBOP VHJK
+
+DECIPHERED MESSAGE (raw German, part 1 only):
+AUFKL XABTE ILUNG XVONX KURTI NOWAX KURTI NOWAX
+NORDW ESTLX SEBEZ XSEBE ZXUAF FLIEG ERSTR ASZER
+IQTUN GXDUB ROWKI XDUBR OWKIX OPOTS CHKAX OPOTS
+CHKAX UMXEI NSAQT DREIN ULLXU HRANG ETRET ENXAN
+GRIFF XINFX RGTX
+
+FORMATTED GERMAN PLAINTEXT (part 1):
+Aufklärungs-Abteilung von Kurtinowa (Kurtinowa), nordwestlich Sebez
+(Sebez), auf Fliegerstraße Richtung Dubrowki (Dubrowki), Opotschka
+(Opotschka), um 18:30 Uhr angetreten. Angriff Infanterie-Regiment ...
+
+ENGLISH TRANSLATION (part 1 only):
+Reconnaissance detachment from Kurtinowa (Kurtinowa), northwest of Sebez
+(Sebez), set out at 18:30 along the flight corridor toward Dubrowki
+(Dubrowki) and Opotschka (Opotschka). The attack by Infantry Regiment ...
+
+Source: https://cryptocellar.org/bgac/heeresgruppe-nord-july-1941.pdf
+
+
+3. 07 JUL 1941 BARBAROSSA 20/2
+-------------------------------
+Context: The continuation of message 20/1 above. The daily key is the same,
+but the sender used a new message starting position for this second part.
+Select the 20/2 preset before typing its ciphertext; selecting a preset
+clears the simulator's printing tape.
+
+Machine:       Enigma I (B/C)
+Reflector:     UKW B
+Rotors:        II - IV - V
+Ring settings: B - U - L  (02 - 21 - 12)
+Windows:       L - S - D
+Plug pairs:    AV BS CG DL FU HZ IN KM OW RX
+
+The source header gives the indicator CRS YPJ and identifying group FNJAU.
+Neither belongs to the ciphertext body below. The recovered message start
+for this part is LSD.
+
+CIPHERTEXT BODY (150 letters):
+SFBWD NJUSE GQOBH KRTAR EEZMW KPPRB XOHDR OEQGB
+BGTQV PGVKB VVGBI MHUSZ YDAJQ IROAX SSSNR EHYGG
+RPISE ZBOVM QIEMM ZCYSG QDGRE RVBIL EKXYQ IRGIR
+QNRDN VRXCY YTNJR SBDPJ BFFKY QWFUS
+
+DECIPHERED MESSAGE (raw German, part 2 only):
+DREIG EHTLA NGSAM ABERS IQERV ORWAE RTSXE INSSI
+EBENN ULLSE QSXUH RXROE MXEIN SXINF RGTXD REIXA
+UFFLI EGERS TRASZ EMITA NFANG XEINS SEQSX KMXKM
+XOSTW XKAME NECXK AMENE CXDIV XKDRX
+
+FORMATTED GERMAN PLAINTEXT (part 2):
+... 3 geht langsam, aber sicher vorwärts. 17:06 Uhr. Röm. I,
+Infanterie-Regiment 3, auf Fliegerstraße, mit Anfang 16 km ostwärts
+Kamenec (Kamenec). Divisionskommandeur.
+
+ENGLISH TRANSLATION (continuing part 1):
+... 3 advances slowly but surely. At 17:06, I/Infantry Regiment 3 is on
+the flight corridor, with its forward end 16 km east of Kamenec (Kamenec).
+Division commander.
+
+Source: https://cryptocellar.org/bgac/heeresgruppe-nord-july-1941.pdf
+
+
+4. 19 NOV 1942 U-264
+---------------------
+Context: An Atlantic U-boat signal sent by U-264's commander, Hartwig Looks,
+during the period when the naval four-rotor Enigma frustrated Allied
+codebreakers. It was the first message broken by the M4 Project in 2006.
+
+Machine:       Enigma M4
+Reflector:     thin B (Bruno)
+Thin rotor:    Beta
+Moving rotors: II - IV - I
+Ring settings: A - A - A - V  (Beta, then moving rotors)
+Windows:       V - J - N - A  (Beta, then moving rotors)
+Plug pairs:    AT BL DF GJ HM NW OP QY RZ VX
+
+The published ciphertext has already had its naval indicator groups removed.
+
+CIPHERTEXT BODY (232 letters):
+NCZW VUSX PNYM INHZ XMQX SFWX WLKJ AHSH
+NMCO CCAK UQPM KCSM HKSE INJU SBLK IOSX
+CKUB HMLL XCSJ USRR DVKO HULX WCCB GVLI
+YXEO AHXR HKKF VDRE WEZL XOBA FGYU JQUK
+GRTV UKAM EURB VEKS UHHV OYHA BCJW MAKL
+FKLM YFVN RIZR VVRT KOFD ANJM OLBG FFLE
+OPRG TFLV RHOW OPBE KVWM UQFM PWPA RMFH
+AGKX IIBG
+
+DECIPHERED MESSAGE (raw German):
+VONV ONJL OOKS JHFF TTTE INSE INSD REIZ
+WOYY QNNS NEUN INHA LTXX BEIA NGRI FFUN
+TERW ASSE RGED RUEC KTYW ABOS XLET ZTER
+GEGN ERST ANDN ULAC HTDR EINU LUHR MARQ
+UANT ONJO TANE UNAC HTSE YHSD REIY ZWOZ
+WONU LGRA DYAC HTSM YSTO SSEN ACHX EKNS
+VIER MBFA ELLT YNNN NNNO OOVI ERYS ICHT
+EINS NULL
+
+FORMATTED GERMAN PLAINTEXT:
+Von Looks. HF-Funktelegramm 1132/19. Inhalt: Bei Angriff unter Wasser
+gedrückt; Wasserbomben. Letzter Gegnerstand 08:30 Uhr, Marinequadrat
+AJ 9863, 220 Grad, 8 Seemeilen; stoße nach. 14 Millibar fällt; NNO 4;
+Sicht 10.
+
+ENGLISH TRANSLATION:
+From Looks. Radio telegram 1132/19. Contents: Forced under water during
+an attack; depth charges. Last enemy position at 08:30, naval grid
+AJ 9863, 220 degrees, 8 nautical miles; pursuing. Fourteen millibars
+falling; north-northeast 4; visibility 10.
+
+Source: https://www.equn.com/m4/m4-project-first-break.html
+
+
+5. 26 DEC 1943 SCHARNHORST
+-------------------------
+Context: A signal intercepted aboard HMS Duke of York during the Battle of
+the North Cape. It is believed to be Scharnhorst's last transmission. The
+British deciphered it in January 1944; researchers independently recovered
+the key in 2008.
+
+Machine:       Enigma M3
+Reflector:     UKW B
+Rotors:        III - VI - VIII
+Ring settings: A - H - M  (01 - 08 - 13)
+Windows:       U - Z - V
+Plug pairs:    AN EZ HK IJ LR MQ OT PV SW UX
+
+The first and last two four-letter groups of the recorded transmission
+(UTKZ RBSB) are repeated naval indicator/procedure groups. Type only the
+20 four-letter groups between them.
+
+CIPHERTEXT BODY (80 letters):
+YKAE NZAP MSCH ZBFO CUVM RMDP YCOF HADZ
+IZME FXTH FLOL PZLF GGBO TGOX GRET DWTJ
+IQHL MXVJ WKZU ASTR
+
+DECIPHERED MESSAGE (raw German):
+STEU EREJ TANA FJOR DJAN STAN DORT QUAA
+ACCC VIER NEUN NEUN ZWOF AHRT ZWON ULSM
+XXSC HARN HORS THCO
+
+FORMATTED GERMAN PLAINTEXT:
+Steuere Tanafjord an. Standort: Marinequadrat AC 4992.
+Fahrt: 20 Seemeilen. Scharnhorst.
+
+ENGLISH TRANSLATION:
+Steering for Tanafjord. Position: naval grid AC 4992. Speed: 20 knots.
+Scharnhorst.
+
+Source: https://www.cryptocellar.org/bgac/scharnhorst.html
+
+
+6. 1940 TURING RAILWAY TEST
+--------------------------
+Context: A worked Railway Enigma example attributed to Alan Turing's
+wartime study.This project uses the Bletchley Park recovered wheel labels
+and wiring, which reproduce the documented key and ciphertext.
+
+Machine:       Railway Enigma, Rocket I
+Reflector:     Settable UKW R (Bletchley wiring)
+Rotors:        III - I - II (left to right, Bletchley labels)
+Ring settings: Z - Q - P - M (UKW, left, middle, right; 26 - 17 - 16 - 13)
+Windows:       J - E - Z - A (UKW, left, middle, right)
+Plugboard:     None
+
+CIPHERTEXT BODY (32 letters):
+QSZVI DVMPN EXACM RWWXU IYOTY NGVVX DZ
+
+DECIPHERED MESSAGE (raw German):
+DEUTS QETRU PPENS INDJE TZTIN ENGLA ND
+
+FORMATTED GERMAN PLAINTEXT:
+Deutsche Truppen sind jetzt in England.
+
+ENGLISH TRANSLATION:
+German troops are now in England.
+
+Wiring and historical context: https://cryptocellar.org/pubs/enigvar.pdf
+Message settings and ciphertext:
+https://github.com/mjculross/Enigma_Visual_Simulator/blob/master/Enigma_Sample_Messages.txt
+
+
+SWISS K VERIFICATION EXAMPLES
+========================================================
+These are published worked checks for the Swiss Air Force K wiring and
+standard stepping. They do not represent intercepted wartime messages and
+therefore are not included as entries in the H menu.
+
+Machine:            Swiss K
+Reflector:          UKW K, position A
+Rotors:             I - II - III (left to right)
+Ring settings:      A - A - A
+Starting positions: A - A - A
+Plugboard:          None
+
+TEST 1
+Ciphertext:         FWFVQJSXCP
+Deciphered text:    HELLOWORLD
+English spacing:    HELLO WORLD
+
+TEST 2
+Ciphertext:         YLYMI
+Deciphered text:    AAAAA
+
+Both decrypts reproduce the published examples. A separate check with ring
+settings B - B - B enciphers AAAAA as YNCQQ. The source-data regression is
+available at tests/verify_swiss_k.py.
+
+Wiring and Swiss machine history: https://cryptocellar.org/pubs/enigvar.pdf
+Published worked checks: https://nrtechstudio.com/tools/swiss-enigma/
