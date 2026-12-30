@@ -38,7 +38,7 @@ Tap two numbered sockets to connect them. Tap a connected socket to remove its p
 
 Presets set the machine configuration, including plugboard pairs, but do not include ciphertext. The **H** button is hidden when the build has no presets. Selecting a preset clears the tape. The matching ciphertext, raw decrypts, translations, and source links are in [HISTORICAL_MESSAGES.txt](HISTORICAL_MESSAGES.txt).
 
-The 7 July 1941 Barbarossa message has separate presets for 20/1 and 20/2 because they use different starting positions. Select 20/1 and type its ciphertext body, then select 20/2 and type its body.
+The 7 July 1941 Barbarossa message has separate presets for 20/1 and 20/2 because they use different starting positions. Select 20/1 and type its ciphertext body, then select 20/2 and type its body. Switching preset, however, will delete the "printed" tape; to preserve it initialize the machine manually using the parameters provided in HISTORICAL_MESSAGES.txt.
 
 ## Choosing models at compile time
 
